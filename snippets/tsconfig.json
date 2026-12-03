@@ -1,0 +1,45 @@
+{
+  "TCEFORM": {
+    "prefix": "tceform",
+    "body": [
+      "TCEFORM.tt_content.${1:header}.label = ${2:Label}",
+      "$0"
+    ],
+    "description": "TCEFORM Feld-Label"
+  },
+  "TCEMAIN": {
+    "prefix": "tcemain",
+    "body": [
+      "TCEMAIN.clearCacheCmd = ${1:all}"
+    ],
+    "description": "TCEMAIN clearCacheCmd"
+  },
+  "TCAdefaults": {
+    "prefix": "tcadefaults",
+    "body": [
+      "TCAdefaults.tt_content.${1:header_layout} = ${2:2}"
+    ],
+    "description": "TCAdefaults für tt_content"
+  },
+  "options": {
+    "prefix": "options",
+    "body": [
+      "options {",
+      "\tpageTree {",
+      "\t\tdoktypesToShowInNewPageDragArea = ${1:1,3,4,6,7,199}",
+      "\t}",
+      "\t$0",
+      "}"
+    ],
+    "description": "User-TSconfig options-Block"
+  },
+  "condition": {
+    "prefix": "cond",
+    "body": [
+      "[${1:backend.user.isAdmin}]",
+      "\t$0",
+      "[END]"
+    ],
+    "description": "TsConfig Condition (SEL)"
+  }
+}

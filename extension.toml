@@ -1,0 +1,13 @@
+id = "typo3-tsconfig"
+name = "TYPO3 TsConfig"
+version = "0.0.1"
+schema_version = 1
+authors = ["Joel Mai <mai@mindshape.de>"]
+description = "Language support for TYPO3 Page-/User-TSconfig (.tsconfig)."
+repository = "https://github.com/mai-space/zed-typo3-tsconfig"
+snippets = ["./snippets/tsconfig.json"]
+
+# TsConfig teilt die TypoScript-Syntax — gleiche Grammar, eigene Language-ID.
+[grammars.typoscript]
+repository = "https://github.com/Teddytrombone/tree-sitter-typoscript"
+rev = "b5d0162b328ec52cf300054a8a23d47f84f55cb4"
